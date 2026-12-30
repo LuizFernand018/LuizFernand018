@@ -16,27 +16,37 @@ Atualmente, estou construindo minha trajetória na tecnologia por meio de estudo
 
 ---
 
+
 ## 🛠️ Tecnologias e Ferramentas
 
 Tecnologias com as quais tenho estudado e desenvolvido projetos:
 
 **Linguagens de Programação**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,python,c](https://skillicons.dev/icons?i=java,python,c)" alt="Java, Python e C" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c" alt="Java, Python e C" />
+</p>
 
 **Banco de Dados**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" alt="PostgreSQL" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" />
+</p>
 
 **Ferramentas de Desenvolvimento**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" alt="Git, GitHub, VS Code e IntelliJ IDEA" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub e VS Code" />
+</p>
 
-**Bibliotecas e ferramentas de análise de dados**
+**Bibliotecas e Ferramentas de Análise de Dados**
 
-\<p>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)" alt="Matplotlib" />   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" alt="Jupyter Notebook" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+</p>
 
 ---
 
@@ -50,7 +60,7 @@ Projeto de **análise exploratória de dados do Campeonato Brasileiro de Futebol
 
 O objetivo é investigar padrões históricos da competição, analisar o desempenho das equipes e explorar possíveis relações entre estatísticas de finalização e resultados das partidas.
 
-**Principais análises desenvolvidas:**
+**Principais Análises Desenvolvidas:**
 
 - 📈 Evolução da média de gols por partida ao longo das temporadas.
 - 🏠 Distribuição dos resultados e investigação da vantagem de jogar em casa.
@@ -58,7 +68,7 @@ O objetivo é investigar padrões históricos da competição, analisar o desemp
 - 🔎 Auditoria da qualidade dos dados e identificação de possíveis inconsistências.
 - 📊 Investigação da relação entre finalizações e resultados das partidas.
 
-**Aspectos técnicos explorados:**
+**Aspectos Técnicos Explorados:**
 
 - Manipulação, limpeza e exploração de dados com Pandas.
 - Operações numéricas com NumPy.
@@ -72,7 +82,7 @@ O objetivo é investigar padrões históricos da competição, analisar o desemp
 
 ---
 
-## 📚 Atualmente estudando
+## 📚 Atualmente Estudando
 
 - **Java:** aprofundamento em Programação Orientada a Objetos e desenvolvimento de aplicações.
 - **Python:** evolução na programação e aplicação em manipulação e análise de dados.
@@ -81,20 +91,25 @@ O objetivo é investigar padrões históricos da competição, analisar o desemp
 
 ---
 
-## 📈 GitHub Statistics
+## 📈 GitHub Activity
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=LuizFernand018&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=LuizFernand018\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LuizFernand018&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=LuizFernand018\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" /> \</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LuizFernand018&theme=tokyonight" alt="GitHub Profile Summary" />
+</p>
 
 ---
 
-## 🤝 Vamos nos conectar?
+## 🤝 Vamos nos Conectar?
 
 Estou aberto a conexões, troca de conhecimentos e oportunidades de aprendizado e desenvolvimento profissional.
 
-\<p>   \<a href="[https://github.com/LuizFernand018](https://github.com/LuizFernand018)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/luiz-fernando-melo/](https://www.linkedin.com/in/luiz-fernando-melo/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
+<p>
+  <a href="https://github.com/LuizFernand018">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/luiz-fernando-melo/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
-
-\<p align="center">
-&#x20; \<i>"Great things are built one commit at a time."\</i> 🚀
-\</p>
